@@ -1,0 +1,37 @@
+Fabbrica di stelle 1.0 – gioca con la massa e la gravità e guarda che stella nasce
+© 2026 Edoardo Battistel · licenza BSD-3
+
+CHE COSA FA
+Tre cursori cambiano la stella sotto i tuoi occhi:
+  - Massa: da 0,01 a 500 masse solari;
+  - Gravità dell'universo: la costante G da 10 volte più debole a 10 volte più forte;
+  - Gravità in superficie: a sinistra la stella si gonfia (gigante, supergiante), a destra la
+    schiacci (nana bianca, stella di neutroni, buco nero).
+Il programma dice che tipo di stella nasce (nana rossa, gialla, stella blu, nana bruna, gigante,
+supergiante, nana bianca, stella di neutroni, buco nero, stella impossibile), la disegna con il suo
+colore vero (corpo nero visto dall'occhio, CIE 1931) e un righello delle dimensioni vere, e calcola
+23 numeri fisici: classe spettrale, raggio, temperatura, luminosità, gravità, densità, velocità di
+fuga, raggio di Schwarzschild, temperatura e pressione al centro, durata della vita, tempo di caduta
+libera e i limiti di massa (fusione, Chandrasekhar, stelle di neutroni, stella più massiccia) che
+cambiano con G.
+Ci sono 12 stelle d'esempio (Sole, Proxima Centauri, Sirio A e B, Spica, R136a1, Aldebaran,
+Betelgeuse, Rigel, Pulsar del Granchio, Cygnus X-1, Luhman 16 A) e 5 pulsanti per portare la stella
+in uno stato (naturale, gigante, nana bianca, stella di neutroni, buco nero).
+È un modello giocattolo fatto di relazioni di scala: la scheda «Come funziona» spiega formule e limiti.
+
+FILE
+  fabbrica_stelle.py         la finestra (libreria finestra_comune 1.1)
+  motore_stelle.py           la fisica, il colore, il disegno, le note
+  finestra_comune.py         copia della libreria comune 1.1 (identica a libreria_finestre/versione_1.1)
+  crea_icona.py              disegna fabbrica_stelle.png e fabbrica_stelle.ico
+  crea_eseguibile_ubuntu.sh  autotest, compilazione, installazione nel menu e sulla Scrivania
+
+COMANDI
+  python3 fabbrica_stelle.py                  finestra
+  python3 fabbrica_stelle.py --scala 200      testo al 200 %
+  python3 fabbrica_stelle.py --autotest 2>&1 | tee ~/Claude/Astropy/fabbrica_stelle_autotest.txt
+  bash crea_eseguibile_ubuntu.sh 2>&1 | tee ~/Claude/Astropy/fabbrica_stelle_compila.txt
+
+Dopo l'installazione: ~/.local/bin/FabbricaStelle, StartupWMClass=Fabbricastelle.
+Servono python3 con tkinter, numpy, matplotlib e pillow; per compilare il venv
+~/Claude/Astropy/venv_compila (come per gli altri programmi).
