@@ -1,0 +1,65 @@
+Fabbrica di stelle 2.0 – nutri la stella, costruisci il suo sistema e guardala vivere
+© 2026 Edoardo Battistel · licenza BSD-3
+
+NOVITÀ DELLA 2.0 – IL GIOCO (scheda «Gioco», la prima)
+  - Nutri la stella: nubi di idrogeno arrivano dai bordi; trascinale (o lanciale) nella stella. Oltre 0,08
+    masse solari si accende la fusione; la stella vive (il Sole ~2 minuti), si gonfia in gigante e inghiotte i
+    pianeti vicini, poi finisce in nebulosa planetaria + nana bianca, supernova + stella di neutroni o buco
+    nero. Nutrendo i resti: supernova Ia (nana bianca oltre 1,44), collasso in buco nero (neutroni oltre 2,2).
+  - Costruisci il sistema: clic nel vuoto = pianeta (o stella compagna, o nube) in orbita circolare;
+    trascinando nel vuoto lo lanci tu, con l'orbita prevista tratteggiata; tasto destro = pianeta in orbita;
+    i corpi si prendono e si rilanciano; le stelle si attraggono e si fondono; la supernova slega i pianeti.
+  - 14 traguardi (100 punti l'uno), punti per le nubi mangiate e i giri dei pianeti; rotella = zoom;
+    «Velocità» lenta/normale/veloce e «Ferma» valgono anche per il gioco. La stella del gioco è la stella di
+    tutta la finestra: cursori, numeri e animazione la seguono, e il cursore della massa cambia la stella del
+    gioco. Anche la G conta: con G doppia orbite più strette e limiti di massa più bassi.
+
+CHE COSA FA
+Tre cursori cambiano la stella sotto i tuoi occhi:
+  - Massa: da 0,01 a 500 masse solari;
+  - Gravità dell'universo: la costante G da 10 volte più debole a 10 volte più forte;
+  - Gravità in superficie: a sinistra la stella si gonfia (gigante, supergiante), a destra la
+    schiacci (nana bianca, stella di neutroni, buco nero).
+NOVITÀ DELLA 1.1 E 1.2: la scheda «Animazione» mostra la stella che RUOTA su se stessa (granuli, macchie,
+celle di convezione delle giganti, bande delle nane brune), con lo schiacciamento ai poli quando gira
+vicino al limite di rottura; la stella di neutroni lampeggia con i suoi due fasci come un faro; il buco
+nero ha il disco di gas che gira più in fretta all'interno, con l'effetto Doppler e la luce piegata
+attorno all'ombra. Il periodo di rotazione è fisico (momento angolare conservato quando gonfi o schiacci
+la stella: P ∝ R²) e l'animazione lo accelera o lo rallenta (tendina «Velocità», pulsanti «Ferma» e
+«Salva il fotogramma…»). La vecchia figura con il righello è nella scheda «Scheda».
+NOVITÀ DELLA 1.2 – CON IL MOUSE sulla scheda «Animazione»: trascina per far girare la stella con la mano e inclinarne
+l'asse (lanciala e continua a girare, poi rallenta); rotella avanti/indietro per schiacciarla o gonfiarla
+(Ctrl + rotella: massa, Maiusc + rotella: G); doppio clic per raddrizzare l'asse; fermati sopra un punto
+per leggere latitudine, temperatura locale (più bassa nelle macchie) e velocità di rotazione; sul disco
+del buco nero: distanza in raggi di Schwarzschild, velocità (in % di c) e temperatura del gas.
+
+Il programma dice che tipo di stella nasce (nana rossa, gialla, stella blu, nana bruna, gigante,
+supergiante, nana bianca, stella di neutroni, buco nero, stella impossibile), la disegna con il suo
+colore vero (corpo nero visto dall'occhio, CIE 1931) e un righello delle dimensioni vere, e calcola
+23 numeri fisici: classe spettrale, raggio, temperatura, luminosità, gravità, densità, velocità di
+fuga, raggio di Schwarzschild, temperatura e pressione al centro, durata della vita, tempo di caduta
+libera e i limiti di massa (fusione, Chandrasekhar, stelle di neutroni, stella più massiccia) che
+cambiano con G.
+Ci sono 12 stelle d'esempio (Sole, Proxima Centauri, Sirio A e B, Spica, R136a1, Aldebaran,
+Betelgeuse, Rigel, Pulsar del Granchio, Cygnus X-1, Luhman 16 A) e 5 pulsanti per portare la stella
+in uno stato (naturale, gigante, nana bianca, stella di neutroni, buco nero).
+È un modello giocattolo fatto di relazioni di scala: la scheda «Come funziona» spiega formule e limiti.
+
+FILE
+  fabbrica_stelle.py         la finestra (libreria finestra_comune 1.1)
+  motore_stelle.py           la fisica (anche la rotazione), il colore, il disegno, le note
+  animazione_stelle.py       la stella che gira (numpy + Pillow), anche come figura trasparente per il gioco
+  gioco_stelle.py            il gioco: mondo, gravità, nubi, pianeti, vita della stella, esplosioni, traguardi
+  finestra_comune.py         copia della libreria comune 1.1 (identica a libreria_finestre/versione_1.1)
+  crea_icona.py              disegna fabbrica_stelle.png e fabbrica_stelle.ico
+  crea_eseguibile_ubuntu.sh  autotest, compilazione, installazione nel menu e sulla Scrivania
+
+COMANDI
+  python3 fabbrica_stelle.py                  finestra
+  python3 fabbrica_stelle.py --scala 200      testo al 200 %
+  python3 fabbrica_stelle.py --autotest 2>&1 | tee ~/Claude/Astropy/fabbrica_stelle_autotest.txt
+  bash crea_eseguibile_ubuntu.sh 2>&1 | tee ~/Claude/Astropy/fabbrica_stelle_compila.txt
+
+Dopo l'installazione: ~/.local/bin/FabbricaStelle, StartupWMClass=Fabbricastelle.
+Servono python3 con tkinter, numpy, matplotlib e pillow; per compilare il venv
+~/Claude/Astropy/venv_compila (come per gli altri programmi).
