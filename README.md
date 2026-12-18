@@ -29,8 +29,8 @@ tens of per cent for real stars with the real *G*, and the formulas are explaine
 | 2.0 | 2026-12-18 | **The game** («Gioco» tab): feed the star with gas clouds, ignition, life bar, giant phase, planetary nebula + white dwarf, supernova + neutron star or black hole, type Ia supernova; launch planets and companion stars with real gravity, orbit preview, mergers, 14 achievements and points | [`versions/2.0`](versions/2.0) |
 
 Each folder is complete and independent (it contains its own copy of `finestra_comune.py` 1.1, the shared
-window library of [tk-common-widgets](https://github.com/EDOKILLER/tk-common-widgets)). Every version is also
-a tag of this repository (`v1.0`, `v1.1`, `v1.2`, `v2.0`). Version 1.2 was never compiled into an executable;
+window library of [tk-common-widgets](https://github.com/EDOKILLER/tk-common-widgets)). The history of this repository
+has one commit per version, in order, with its original date. Version 1.2 was never compiled into an executable;
 1.0, 1.1 and 2.0 were compiled and passed their self-test on Ubuntu (2.0: 55/55, 1903 window checks at
 100/150/200 % text size, 0 problems).
 
