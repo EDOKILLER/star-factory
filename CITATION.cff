@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. Note: this project is abandoned and no longer developed."
+title: "Star Factory (Fabbrica di stelle)"
+abstract: "A Tkinter toy model and game to build stars by changing their mass, the gravitational constant and their surface gravity, watch them rotate, feed them with gas clouds and build their planetary systems. Abandoned on 2026-12-18; all versions (1.0-2.0) are included."
+authors:
+  - family-names: "Battistel"
+    given-names: "Edoardo"
+version: "2.0"
+date-released: "2026-12-18"
+license: BSD-3-Clause
+repository-code: "https://github.com/EDOKILLER/star-factory"
+keywords:
+  - astronomy
+  - astrophysics
+  - stellar physics
+  - stellar evolution
+  - gravitational constant
+  - black holes
+  - neutron stars
+  - white dwarfs
+  - game
+  - tkinter
